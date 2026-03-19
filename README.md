@@ -4,13 +4,13 @@ A bash utility that validates SSH private keys and optionally fixes common issue
 
 ## What It Fixes
 
-- **Unsafe permissions** — detects and fixes keys with group/other read access (sets to `600`)
-- **CRLF line endings** — common when keys are copied from Windows or pasted through web interfaces
-- **Trailing whitespace / blank padding** — invisible characters that break key parsing
-- **Wrong ownership** — detects keys owned by a different user
-- **Malformed PEM markers** — checks for valid `BEGIN/END PRIVATE KEY` headers
-- **Parse validation** — runs `ssh-keygen` to verify the key is actually usable
-- **Public key mismatch** — compares derived public key against existing `.pub` file
+- **Unsafe permissions**: detects and fixes keys with group/other read access (sets to `600`)
+- **CRLF line endings**: common when keys are copied from Windows or pasted through web interfaces
+- **Trailing whitespace / blank padding**: invisible characters that break key parsing
+- **Wrong ownership**: detects keys owned by a different user
+- **Malformed PEM markers**: checks for valid `BEGIN/END PRIVATE KEY` headers
+- **Parse validation**: runs `ssh-keygen` to verify the key is actually usable
+- **Public key mismatch**: compares derived public key against existing `.pub` file
 
 ## Install
 
